@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Situations de logement</title>
+  <style>
+    @media print {
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        width: 210mm;
+        height: 297mm;
+        padding: 10mm;
+        box-sizing: border-box;
+        page-break-inside: avoid;
+      }
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #2c3e50;
+      font-size: 20px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 6px;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #eaeaea;
+      text-align: left;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      font-size: 12px;
+      padding: 4px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 30px;
+      max-height: 60px;
+    }
+
+    .urgent-cell {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Situations de logement</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Logement</th>
+          <th>Éducateur</th>
+          <th>Date de constat</th>
+          <th>Constat</th>
+          <th>Décision</th>
+          <th>Type / Urgent</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 10 lignes maximisées pour A4 -->
+        <tr><td><textarea name="logement_1"></textarea></td><td><input type="text" name="educateur_1"></td><td><input type="date" name="date_1"></td><td><textarea name="constat_1"></textarea></td><td><textarea name="decision_1"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_1" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_2"></textarea></td><td><input type="text" name="educateur_2"></td><td><input type="date" name="date_2"></td><td><textarea name="constat_2"></textarea></td><td><textarea name="decision_2"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_2" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_3"></textarea></td><td><input type="text" name="educateur_3"></td><td><input type="date" name="date_3"></td><td><textarea name="constat_3"></textarea></td><td><textarea name="decision_3"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_3" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_4"></textarea></td><td><input type="text" name="educateur_4"></td><td><input type="date" name="date_4"></td><td><textarea name="constat_4"></textarea></td><td><textarea name="decision_4"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_4" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_5"></textarea></td><td><input type="text" name="educateur_5"></td><td><input type="date" name="date_5"></td><td><textarea name="constat_5"></textarea></td><td><textarea name="decision_5"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_5" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_6"></textarea></td><td><input type="text" name="educateur_6"></td><td><input type="date" name="date_6"></td><td><textarea name="constat_6"></textarea></td><td><textarea name="decision_6"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_6" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_7"></textarea></td><td><input type="text" name="educateur_7"></td><td><input type="date" name="date_7"></td><td><textarea name="constat_7"></textarea></td><td><textarea name="decision_7"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_7" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_8"></textarea></td><td><input type="text" name="educateur_8"></td><td><input type="date" name="date_8"></td><td><textarea name="constat_8"></textarea></td><td><textarea name="decision_8"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_8" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_9"></textarea></td><td><input type="text" name="educateur_9"></td><td><input type="date" name="date_9"></td><td><textarea name="constat_9"></textarea></td><td><textarea name="decision_9"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_9" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_10"></textarea></td><td><input type="text" name="educateur_10"></td><td><input type="date" name="date_10"></td><td><textarea name="constat_10"></textarea></td><td><textarea name="decision_10"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_10" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_11"></textarea></td><td><input type="text" name="educateur_11"></td><td><input type="date" name="date_11"></td><td><textarea name="constat_11"></textarea></td><td><textarea name="decision_11"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_11" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_12"></textarea></td><td><input type="text" name="educateur_12"></td><td><input type="date" name="date_12"></td><td><textarea name="constat_12"></textarea></td><td><textarea name="decision_12"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_12" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_13"></textarea></td><td><input type="text" name="educateur_13"></td><td><input type="date" name="date_13"></td><td><textarea name="constat_13"></textarea></td><td><textarea name="decision_13"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_13" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_14"></textarea></td><td><input type="text" name="educateur_14"></td><td><input type="date" name="date_14"></td><td><textarea name="constat_14"></textarea></td><td><textarea name="decision_14"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_14" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_15"></textarea></td><td><input type="text" name="educateur_15"></td><td><input type="date" name="date_15"></td><td><textarea name="constat_15"></textarea></td><td><textarea name="decision_15"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_15" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_16"></textarea></td><td><input type="text" name="educateur_16"></td><td><input type="date" name="date_16"></td><td><textarea name="constat_16"></textarea></td><td><textarea name="decision_16"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_16" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_17"></textarea></td><td><input type="text" name="educateur_17"></td><td><input type="date" name="date_17"></td><td><textarea name="constat_17"></textarea></td><td><textarea name="decision_17"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_17" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_18"></textarea></td><td><input type="text" name="educateur_18"></td><td><input type="date" name="date_18"></td><td><textarea name="constat_18"></textarea></td><td><textarea name="decision_18"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_18" placeholder="Oui / Non"></td></tr>
+        <tr><td><textarea name="logement_19"></textarea></td><td><input type="text" name="educateur_19"></td><td><input type="date" name="date_19"></td><td><textarea name="constat_19"></textarea></td><td><textarea name="decision_19"></textarea></td><td class="urgent-cell"><input type="text" name="urgent_19" placeholder="Oui / Non"></td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
